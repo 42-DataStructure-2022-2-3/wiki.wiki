@@ -22,7 +22,8 @@ int main (void)
 
 - 문제점
     
-    deleteLinkedDeque 안에서 분명 pDeque에 대한 댕글링 포인터 처리를 해주었으나, main 에서 pDeque 변수를 찍어보면 free했던, 주소값을 가르키고 있음을 확인할 수 있다.
+    deleteLinkedDeque 안에서 분명 pDeque에 대한 댕글링 포인터 처리를 해주었으나, 
+main 에서 pDeque 변수를 찍어보면 free했던, 주소값을 가르키고 있음을 확인할 수 있다.
     
 - 원인
     - main 에 선언된 LinkedDeque *pQueue 와 deleteLinkedDeque의 전달인자로 받은 *pQueue 는 같은 heap 메모리의 공간을 가르키지만 
