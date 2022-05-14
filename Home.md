@@ -11,7 +11,7 @@
     + [리스트의 구현과 활용](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%9D%98-%EA%B5%AC%ED%98%84%EA%B3%BC-%ED%99%9C%EC%9A%A9)
     + [스택](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%EC%8A%A4%ED%83%9D)
     + [스택 응용](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%EC%8A%A4%ED%83%9D-%EC%9D%91%EC%9A%A9)
-    + [큐](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%ED%81%90)
+    + [큐](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/Queue-ISSUE)
     + [큐 응용](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%ED%81%90-%EC%9D%91%EC%9A%A9)
     + [트리 개념](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%ED%8A%B8%EB%A6%AC-%EA%B0%9C%EB%85%90)
     + [이진 트리](https://github.com/42-DataStructure-2022-2-3/wiki/wiki/%EC%9D%B4%EC%A7%84%ED%8A%B8%EB%A6%AC)
